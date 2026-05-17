@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Essay — Donggwan Lee</title>
+  <meta name="description" content="Template for adding a new writing detail page to Donggwan Lee's portfolio.">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="../index.html" class="wordmark">Donggwan Lee<span class="dot">.</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="../index.html">Index</a>
+        <a href="../work.html">Work</a>
+        <a href="../films.html">Films</a>
+        <a href="../about.html">About</a>
+        <a href="../resume.html">Resume</a>
+        <a href="../writing.html">Writing</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <article class="article" data-screen-label="Writing detail">
+      <aside class="article__meta">
+        <div><p>Date</p><dd>Sept 14, 2025</dd></div>
+        <div><p>Read</p><dd>5 min</dd></div>
+        <div style="margin-top: var(--s-5);">
+          <a class="arrow-link" href="../writing.html"><span class="arr">←</span> All writing</a>
+        </div>
+      </aside>
+
+      <div class="article__body">
+        <p class="eyebrow">Writing · Detail (template)</p>
+        <h1>What I Learned by Drawing Every Chart Twice</h1>
+        <p class="lead">On the difference between making a chart for yourself and making one for a stranger who is in a hurry.</p>
+
+        <p>This page is a template. Duplicate it for each post — rename the file (for example <code>writing/on-fieldwork.html</code>) and update the meta and body copy. The link from the writing index is set via the <code>page</code> field in <code>assets/data/writing.json</code>.</p>
+
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+        <h3>A subhead</h3>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+        <blockquote style="font-family: var(--font-serif); font-size: 1.4rem; line-height: 1.35; border-left: 2px solid var(--accent); margin: var(--s-6) 0; padding-left: var(--s-5); color: var(--ink-soft);">
+          A pull-quote, for the moment something deserves a pause.
+        </blockquote>
+
+        <p>Continue the essay here. Replace this body with the real piece — Markdown-to-HTML works fine; just paste the rendered HTML.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="col">
+        <h4>Elsewhere</h4>
+        <ul data-profile="links"></ul>
+      </div>
+      <div class="colophon">© <span data-year>2026</span> Donggwan Lee</div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

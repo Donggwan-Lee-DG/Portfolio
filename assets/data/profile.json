@@ -1,0 +1,28 @@
+{
+  "name": "Donggwan Lee",
+  "shortName": "Donggwan",
+  "tagline": "Economics analysis, research writing, and documentary storytelling.",
+  "location": "United States",
+  "email": "replace-with-your-email@example.com",
+  "resume": "assets/docs/resume.pdf",
+  "links": [
+    { "label": "Email",     "href": "mailto:replace-with-your-email@example.com" },
+    { "label": "LinkedIn",  "href": "https://linkedin.com/in/replace-with-your-handle" },
+    { "label": "GitHub",    "href": "https://github.com/replace-with-your-handle" },
+    { "label": "YouTube",   "href": "https://youtube.com/@replace-with-your-handle" },
+    { "label": "Resume",    "href": "assets/docs/resume.pdf" }
+  ],
+  "bioShort": "Donggwan Lee builds economics projects that turn messy questions into clear evidence, then uses writing and film to make the findings understandable to people outside the spreadsheet.",
+  "bioLong": [
+    "Donggwan Lee is building a portfolio across economics research, data communication, and nonfiction film. His economics work focuses on turning policy and market questions into clean empirical projects: defining the question, organizing the data, checking the assumptions, and explaining the result in plain language.",
+    "His film work brings the same discipline to visual storytelling. The projects here emphasize observation, interviews, editing judgment, and the ability to make abstract systems feel concrete through people, places, and details.",
+    "This site is designed for recruiters looking for someone who can analyze, communicate, and execute across formats: a candidate comfortable with numbers, narrative, and the work of making complex ideas legible."
+  ],
+  "affiliations": [
+    { "label": "Education", "value": "Economics-focused undergraduate portfolio" },
+    { "label": "Focus",     "value": "Applied economics, data storytelling, documentary film" },
+    { "label": "Tools",     "value": "Python, R, Stata, spreadsheets, Premiere Pro, DaVinci Resolve" },
+    { "label": "Languages", "value": "English, Korean" },
+    { "label": "Available", "value": "Research, analyst, media, and strategy internships" }
+  ]
+}

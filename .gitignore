@@ -1,0 +1,15 @@
+# OS noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Editor
+.vscode/
+.idea/
+
+# Local server logs
+*.log
+
+# Build artifacts (none expected, but just in case)
+node_modules/
+dist/

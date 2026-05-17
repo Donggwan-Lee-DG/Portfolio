@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "how-i-explain-a-chart",
+    "title": "How I Explain a Chart to Someone in a Hurry",
+    "date": "2026-02-12",
+    "readtime": "5 min",
+    "excerpt": "A short note on turning analysis into decisions: what to label, what to remove, and what the reader needs first.",
+    "page": "writing/how-i-explain-a-chart.html"
+  },
+  {
+    "slug": "what-film-taught-me-about-research",
+    "title": "What Film Taught Me About Research",
+    "date": "2025-11-04",
+    "readtime": "7 min",
+    "excerpt": "Interviewing, editing, and field observation all sharpen the same skill: noticing what the first draft misses.",
+    "page": "writing/what-film-taught-me-about-research.html"
+  },
+  {
+    "slug": "recruiter-notes",
+    "title": "Recruiter Notes: How to Read This Portfolio",
+    "date": "2025-08-18",
+    "readtime": "4 min",
+    "excerpt": "A guide to the strengths this site is meant to demonstrate: analytical judgment, communication, and execution.",
+    "page": "writing/recruiter-notes.html"
+  },
+  {
+    "slug": "from-question-to-output",
+    "title": "From Question to Output",
+    "date": "2025-05-22",
+    "readtime": "6 min",
+    "excerpt": "The workflow I use for turning broad economics questions into a clean deliverable.",
+    "page": "writing/from-question-to-output.html"
+  }
+]

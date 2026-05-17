@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "labor-market-dashboard",
+    "title": "Labor Market Dashboard for Recruiters",
+    "kind": "Data Project",
+    "year": "2026",
+    "tags": ["Labor", "Python", "Data Visualization"],
+    "summary": "A compact analysis project showing how employment, wages, and job postings can be cleaned, compared, and explained for a non-technical audience.",
+    "external": null,
+    "page": "work/labor-market-dashboard.html"
+  },
+  {
+    "slug": "policy-brief-template",
+    "title": "Policy Brief: Incentives, Tradeoffs, and Evidence",
+    "kind": "Writing Sample",
+    "year": "2026",
+    "tags": ["Public Economics", "Policy Writing"],
+    "summary": "A recruiter-facing policy memo format that turns an economics question into a clear argument, evidence base, and recommendation.",
+    "external": null,
+    "page": "work/policy-brief-template.html"
+  },
+  {
+    "slug": "film-impact-analysis",
+    "title": "Film Impact Analysis: Audience, Story, and Distribution",
+    "kind": "Case Study",
+    "year": "2025",
+    "tags": ["Film", "Strategy", "Research"],
+    "summary": "A case study connecting creative decisions to audience goals, distribution constraints, and measurable project outcomes.",
+    "external": null,
+    "page": "work/film-impact-analysis.html"
+  },
+  {
+    "slug": "econometrics-replication",
+    "title": "Econometrics Replication Notebook",
+    "kind": "Class Project",
+    "year": "2025",
+    "tags": ["Econometrics", "Replication", "R"],
+    "summary": "A reproducible workflow for reading a paper, rebuilding tables, documenting assumptions, and explaining what changed.",
+    "external": null,
+    "page": "work/econometrics-replication.html"
+  },
+  {
+    "slug": "market-research-memo",
+    "title": "Market Research Memo: Signals From Messy Data",
+    "kind": "Research Memo",
+    "year": "2024",
+    "tags": ["Market Research", "Writing", "Analysis"],
+    "summary": "A concise memo showing how to separate signal from noise, summarize uncertainty, and recommend next steps.",
+    "external": null,
+    "page": "work/market-research-memo.html"
+  }
+]

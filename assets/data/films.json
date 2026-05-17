@@ -1,0 +1,47 @@
+[
+  {
+    "id": "M7lc1UVf-VE",
+    "title": "Recruiter Reel",
+    "kind": "Portfolio Reel",
+    "year": "2026",
+    "runtime": "2 min",
+    "role": "Editor / Producer",
+    "description": "A short reel slot for the strongest film excerpts, interviews, and visual storytelling samples."
+  },
+  {
+    "id": "jNQXAC9IVRw",
+    "title": "Observed Systems",
+    "kind": "Short Documentary",
+    "year": "2025",
+    "runtime": "8 min",
+    "role": "Writer / Director",
+    "description": "A documentary placeholder for a people-centered story about institutions, work, or community life."
+  },
+  {
+    "id": "aqz-KE-bpKQ",
+    "title": "Process Notes",
+    "kind": "Process Piece",
+    "year": "2025",
+    "runtime": "6 min",
+    "role": "Director / Editor",
+    "description": "A process-focused film slot for showing planning, interviewing, shooting, and editing judgment."
+  },
+  {
+    "id": "ScMzIvxBSi4",
+    "title": "Portrait Study",
+    "kind": "Interview Film",
+    "year": "2024",
+    "runtime": "5 min",
+    "role": "Director / Editor",
+    "description": "A slot for a character-driven film that demonstrates interviewing, pacing, and emotional clarity."
+  },
+  {
+    "id": "dQw4w9WgXcQ",
+    "title": "Field Notes",
+    "kind": "Visual Essay",
+    "year": "2024",
+    "runtime": "7 min",
+    "role": "Writer / Editor",
+    "description": "A slot for an essay film connecting observation, argument, and visual structure."
+  }
+]
