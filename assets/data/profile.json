@@ -8,8 +8,9 @@
   "links": [
     { "label": "Email",    "href": "mailto:donggwan.lee@outlook.com" },
     { "label": "LinkedIn", "href": "https://www.linkedin.com/in/donggwan-lee-08019336a" },
-    { "label": "YouTube",  "href": "https://www.youtube.com/@paperplane5602" },
-    { "label": "Resume",   "href": "assets/docs/resume.pdf" }
+    { "label": "YouTube",   "href": "https://www.youtube.com/@paperplane5602" },
+    { "label": "Instagram", "href": "https://www.instagram.com/ehdrhksi/" },
+    { "label": "Resume",    "href": "assets/docs/resume.pdf" }
   ],
   "bioShort": "Donggwan Lee builds economics projects that turn messy questions into clear evidence, then uses writing and film to make the findings understandable to people outside the spreadsheet.",
   "bioLong": [
