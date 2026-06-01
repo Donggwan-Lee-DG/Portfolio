@@ -3,14 +3,13 @@
   "shortName": "Donggwan",
   "tagline": "Economics analysis, research writing, and documentary storytelling.",
   "location": "United States",
-  "email": "replace-with-your-email@example.com",
+  "email": "donggwan.lee@outlook.com",
   "resume": "assets/docs/resume.pdf",
   "links": [
-    { "label": "Email",     "href": "mailto:replace-with-your-email@example.com" },
-    { "label": "LinkedIn",  "href": "https://linkedin.com/in/replace-with-your-handle" },
-    { "label": "GitHub",    "href": "https://github.com/replace-with-your-handle" },
-    { "label": "YouTube",   "href": "https://youtube.com/@replace-with-your-handle" },
-    { "label": "Resume",    "href": "assets/docs/resume.pdf" }
+    { "label": "Email",    "href": "mailto:donggwan.lee@outlook.com" },
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/donggwan-lee-08019336a" },
+    { "label": "YouTube",  "href": "https://www.youtube.com/@paperplane5602" },
+    { "label": "Resume",   "href": "assets/docs/resume.pdf" }
   ],
   "bioShort": "Donggwan Lee builds economics projects that turn messy questions into clear evidence, then uses writing and film to make the findings understandable to people outside the spreadsheet.",
   "bioLong": [
